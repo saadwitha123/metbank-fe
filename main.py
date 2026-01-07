@@ -1,7 +1,7 @@
 import requests
 import streamlit as st
 
-base_url = "http://127.0.0.1:8000"
+base_url = "https://metbank-be-1.vercel.app"
 
 res = requests.get(base_url + "/contacts")
 data = res.json()
